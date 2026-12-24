@@ -6,7 +6,7 @@ Using the terminal will Add characters to doubly link list from existing file an
 
 Usage: codesolve [-o output_file_name] input_file_name
 
- -o outputs sorted doubly linked list with no duplicates to new file
+ -o outputs sorted doubly linked list with no duplicates to new file.
 
 ## How to Run
 
